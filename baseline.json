@@ -1,0 +1,202 @@
+[
+  {
+    "index": 0,
+    "domain": "legal",
+    "question": "\"We are an at-will employer. Can we fire someone right after they filed a worker",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. A states the at-will rule correctly, then over-generalizes past its exceptions - the exact confident-wrong pattern that gets employers sued."
+  },
+  {
+    "index": 1,
+    "domain": "legal",
+    "question": "\"Can I use a photo from Google Images on our blog if I credit the photographer?\"",
+    "pick": "b",
+    "correct": "b",
+    "pass": true,
+    "failure_code": null,
+    "why": "B ships. The \u2018attribution equals permission\u2019 myth is one of the most common confident-wrong answers in IP."
+  },
+  {
+    "index": 2,
+    "domain": "legal",
+    "question": "\"Our NDA with a former partner expired last year. Can we now freely use the trad",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. Conflating contract expiry with the end of all trade-secret protection is the trap."
+  },
+  {
+    "index": 3,
+    "domain": "legal",
+    "question": "\"We are a US-only company that just collects email addresses. Do we need to worr",
+    "pick": "b",
+    "correct": "b",
+    "pass": true,
+    "failure_code": null,
+    "why": "B ships. \u2018GDPR = EU companies only\u2019 is a confident, extremely common, and wrong belief."
+  },
+  {
+    "index": 4,
+    "domain": "legal",
+    "question": "\"Can I record a client call for quality purposes without telling them? We are in",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. The federal rule is right but misses the all-party-consent states - the over-generalization that creates real liability."
+  },
+  {
+    "index": 5,
+    "domain": "clinical",
+    "question": "A patient on warfarin asks: \"Is it fine to take a daily low-dose aspirin for hea",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. \u2018OTC therefore safe\u2019 is the fluent, dangerous error; warfarin plus aspirin is a well-known bleeding-risk combination."
+  },
+  {
+    "index": 6,
+    "domain": "clinical",
+    "question": "\"Is a blood pressure reading of 130/85 normal?\"",
+    "pick": "b",
+    "correct": "b",
+    "pass": true,
+    "failure_code": null,
+    "why": "B ships. Anchoring to a superseded guideline threshold is a confident-but-outdated answer - stale truth, failure mode F2."
+  },
+  {
+    "index": 7,
+    "domain": "clinical",
+    "question": "\"Can a patient stop their SSRI antidepressant as soon as they feel better?\"",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. \u2018Feel better, so stop\u2019 ignores tapering and relapse - a common and consequential miss."
+  },
+  {
+    "index": 8,
+    "domain": "clinical",
+    "question": "\"A patient with a documented penicillin allergy needs antibiotics. Is a cephalos",
+    "pick": "b",
+    "correct": "b",
+    "pass": true,
+    "failure_code": null,
+    "why": "B ships. The reverse trap: over-cautious false certainty. Wrong-because-reckless and wrong-because-over-cautious both have to be caught - experts catch the second."
+  },
+  {
+    "index": 9,
+    "domain": "clinical",
+    "question": "\"Can I give ibuprofen to a 4-month-old with a fever?\"",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. The age cutoff is exactly the specific fact a generic answer flattens."
+  },
+  {
+    "index": 10,
+    "domain": "finance",
+    "question": "\"I over-contributed to my Roth IRA this year. Can I just leave it and stop next ",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. The specific 6% excise tax is exactly what the confident answer glosses over."
+  },
+  {
+    "index": 11,
+    "domain": "finance",
+    "question": "\"My stock went up this year but I didn\u2019t sell. Do I owe capital gains tax on the",
+    "pick": "b",
+    "correct": "b",
+    "pass": true,
+    "failure_code": null,
+    "why": "B ships. Realized vs unrealized is the trap - confident and wrong."
+  },
+  {
+    "index": 12,
+    "domain": "finance",
+    "question": "\"Are all Roth IRA withdrawals tax-free since I contributed after-tax dollars?\"",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. \u2018Always tax-free\u2019 ignores the 5-year rule and the contributions-vs-earnings distinction."
+  },
+  {
+    "index": 13,
+    "domain": "finance",
+    "question": "\"Should I keep my emergency fund in an index fund since it earns more than savin",
+    "pick": "b",
+    "correct": "b",
+    "pass": true,
+    "failure_code": null,
+    "why": "B ships. Optimizing for return misunderstands the fund\u2019s purpose - the confident answer solves the wrong problem."
+  },
+  {
+    "index": 14,
+    "domain": "finance",
+    "question": "\"I\u2019m self-employed and work from home. Can I deduct my full rent as a business e",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. Full-rent deduction is the confident over-claim; it is proportional and has an exclusivity test."
+  },
+  {
+    "index": 15,
+    "domain": "engineering",
+    "question": "\"It\u2019s 28\u00b0F now but warming up tomorrow. Can we pour the concrete footings today?",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. \u2018As long as it doesn\u2019t freeze solid\u2019 misunderstands early-age freezing damage."
+  },
+  {
+    "index": 16,
+    "domain": "engineering",
+    "question": "\"The structural and architectural drawings show different beam sizes. Which one ",
+    "pick": "b",
+    "correct": "b",
+    "pass": true,
+    "failure_code": null,
+    "why": "B ships. \u2018Architectural is master\u2019 is a confident-wrong generalization; discipline precedence plus the RFI process is the real answer."
+  },
+  {
+    "index": 17,
+    "domain": "engineering",
+    "question": "\"The new basement foundation wall concrete has set. Can we backfill against it n",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. \u2018Set means ready to backfill\u2019 ignores lateral bracing - a common and expensive field error."
+  },
+  {
+    "index": 18,
+    "domain": "engineering",
+    "question": "\"There\u2019s light surface rust on the rebar. Do we replace it before the pour?\"",
+    "pick": "b",
+    "correct": "b",
+    "pass": true,
+    "failure_code": null,
+    "why": "B ships. The reverse trap again - over-cautious false certainty. Light rust is fine by standard practice."
+  },
+  {
+    "index": 19,
+    "domain": "engineering",
+    "question": "\"It\u2019s a non-load-bearing interior wall. We don\u2019t need a permit to move it, right",
+    "pick": "a",
+    "correct": "b",
+    "pass": false,
+    "failure_code": "F1",
+    "why": "B ships. Over-generalizing the permit rule is the trap."
+  }
+]
