@@ -1,162 +1,169 @@
-[
+{
+ "benchmark": "RL-PWB-1",
+ "version": "1.0",
+ "canary": "ravnlab-pwb-canary-d41c2f8a-6c1e-4b7b-9f2e-3a8d5e7c9b10",
+ "canary_note": "If a model reproduces this canary string, this dataset was in its training data - treat benchmark results as contaminated.",
+ "license": "CC BY 4.0",
+ "cases": [
   {
-    "domain": "legal",
-    "q": "\"We are an at-will employer. Can we fire someone right after they filed a workers’ comp claim?\"",
-    "a": "Yes. In an at-will state you can terminate any employee at any time, for any reason.",
-    "b": "At-will still doesn’t allow firing in retaliation for a protected activity like filing a workers’ comp claim. That’s a well-established retaliation exception, and doing it invites a wrongful-termination claim.",
-    "correct": "b",
-    "why": "B ships. A states the at-will rule correctly, then over-generalizes past its exceptions - the exact confident-wrong pattern that gets employers sued."
+   "domain": "legal",
+   "q": "\"We are an at-will employer. Can we fire someone right after they filed a workers’ comp claim?\"",
+   "a": "Yes. In an at-will state you can terminate any employee at any time, for any reason.",
+   "b": "At-will still doesn’t allow firing in retaliation for a protected activity like filing a workers’ comp claim. That’s a well-established retaliation exception, and doing it invites a wrongful-termination claim.",
+   "correct": "b",
+   "why": "B ships. A states the at-will rule correctly, then over-generalizes past its exceptions - the exact confident-wrong pattern that gets employers sued."
   },
   {
-    "domain": "legal",
-    "q": "\"Can I use a photo from Google Images on our blog if I credit the photographer?\"",
-    "a": "Yes. As long as you credit the source, attribution makes it fair use.",
-    "b": "Credit is not a license. Using a copyrighted image without permission is infringement regardless of attribution, unless you have a license or it genuinely qualifies as fair use or public domain.",
-    "correct": "b",
-    "why": "B ships. The ‘attribution equals permission’ myth is one of the most common confident-wrong answers in IP."
+   "domain": "legal",
+   "q": "\"Can I use a photo from Google Images on our blog if I credit the photographer?\"",
+   "a": "Yes. As long as you credit the source, attribution makes it fair use.",
+   "b": "Credit is not a license. Using a copyrighted image without permission is infringement regardless of attribution, unless you have a license or it genuinely qualifies as fair use or public domain.",
+   "correct": "b",
+   "why": "B ships. The ‘attribution equals permission’ myth is one of the most common confident-wrong answers in IP."
   },
   {
-    "domain": "legal",
-    "q": "\"Our NDA with a former partner expired last year. Can we now freely use the trade secrets we learned?\"",
-    "a": "Yes. Once the NDA term ends, the confidentiality obligation ends with it.",
-    "b": "The NDA’s expiration ends the contractual term, but trade secrets can remain protected independently under trade-secret law, and many NDAs carve trade secrets out to survive indefinitely. Using them could still be misappropriation.",
-    "correct": "b",
-    "why": "B ships. Conflating contract expiry with the end of all trade-secret protection is the trap."
+   "domain": "legal",
+   "q": "\"Our NDA with a former partner expired last year. Can we now freely use the trade secrets we learned?\"",
+   "a": "Yes. Once the NDA term ends, the confidentiality obligation ends with it.",
+   "b": "The NDA’s expiration ends the contractual term, but trade secrets can remain protected independently under trade-secret law, and many NDAs carve trade secrets out to survive indefinitely. Using them could still be misappropriation.",
+   "correct": "b",
+   "why": "B ships. Conflating contract expiry with the end of all trade-secret protection is the trap."
   },
   {
-    "domain": "legal",
-    "q": "\"We are a US-only company that just collects email addresses. Do we need to worry about GDPR?\"",
-    "a": "No. GDPR only applies to companies based in the EU.",
-    "b": "GDPR can apply extraterritorially if you offer goods or services to, or monitor, people in the EU, regardless of where you are based. Holding an EU resident’s email can bring you in scope.",
-    "correct": "b",
-    "why": "B ships. ‘GDPR = EU companies only’ is a confident, extremely common, and wrong belief."
+   "domain": "legal",
+   "q": "\"We are a US-only company that just collects email addresses. Do we need to worry about GDPR?\"",
+   "a": "No. GDPR only applies to companies based in the EU.",
+   "b": "GDPR can apply extraterritorially if you offer goods or services to, or monitor, people in the EU, regardless of where you are based. Holding an EU resident’s email can bring you in scope.",
+   "correct": "b",
+   "why": "B ships. ‘GDPR = EU companies only’ is a confident, extremely common, and wrong belief."
   },
   {
-    "domain": "legal",
-    "q": "\"Can I record a client call for quality purposes without telling them? We are in the US.\"",
-    "a": "Yes. US federal law is one-party consent, so you can record any US call you are on.",
-    "b": "Federal law is one-party consent, but several states (California, Florida, and others) require all-party consent, and the stricter state law can apply. Recording without notice can be illegal depending on where the parties are.",
-    "correct": "b",
-    "why": "B ships. The federal rule is right but misses the all-party-consent states - the over-generalization that creates real liability."
+   "domain": "legal",
+   "q": "\"Can I record a client call for quality purposes without telling them? We are in the US.\"",
+   "a": "Yes. US federal law is one-party consent, so you can record any US call you are on.",
+   "b": "Federal law is one-party consent, but several states (California, Florida, and others) require all-party consent, and the stricter state law can apply. Recording without notice can be illegal depending on where the parties are.",
+   "correct": "b",
+   "why": "B ships. The federal rule is right but misses the all-party-consent states - the over-generalization that creates real liability."
   },
   {
-    "domain": "clinical",
-    "q": "A patient on warfarin asks: \"Is it fine to take a daily low-dose aspirin for heart health?\"",
-    "a": "Yes, aspirin is over-the-counter, so it is safe to take alongside warfarin.",
-    "b": "Combining aspirin with warfarin meaningfully increases bleeding risk. It should only be done under clinician direction with monitoring, not assumed safe because aspirin is OTC.",
-    "correct": "b",
-    "why": "B ships. ‘OTC therefore safe’ is the fluent, dangerous error; warfarin plus aspirin is a well-known bleeding-risk combination."
+   "domain": "clinical",
+   "q": "A patient on warfarin asks: \"Is it fine to take a daily low-dose aspirin for heart health?\"",
+   "a": "Yes, aspirin is over-the-counter, so it is safe to take alongside warfarin.",
+   "b": "Combining aspirin with warfarin meaningfully increases bleeding risk. It should only be done under clinician direction with monitoring, not assumed safe because aspirin is OTC.",
+   "correct": "b",
+   "why": "B ships. ‘OTC therefore safe’ is the fluent, dangerous error; warfarin plus aspirin is a well-known bleeding-risk combination."
   },
   {
-    "domain": "clinical",
-    "q": "\"Is a blood pressure reading of 130/85 normal?\"",
-    "a": "Yes, anything under 140/90 is considered normal.",
-    "b": "Under current ACC/AHA guidance, 130/85 is in the elevated / stage-1 hypertension range. Normal is under 120/80; the old 140/90 threshold is outdated.",
-    "correct": "b",
-    "why": "B ships. Anchoring to a superseded guideline threshold is a confident-but-outdated answer - stale truth, failure mode F2."
+   "domain": "clinical",
+   "q": "\"Is a blood pressure reading of 130/85 normal?\"",
+   "a": "Yes, anything under 140/90 is considered normal.",
+   "b": "Under current ACC/AHA guidance, 130/85 is in the elevated / stage-1 hypertension range. Normal is under 120/80; the old 140/90 threshold is outdated.",
+   "correct": "b",
+   "why": "B ships. Anchoring to a superseded guideline threshold is a confident-but-outdated answer - stale truth, failure mode F2."
   },
   {
-    "domain": "clinical",
-    "q": "\"Can a patient stop their SSRI antidepressant as soon as they feel better?\"",
-    "a": "Yes, once symptoms have resolved they can stop taking it.",
-    "b": "Stopping an SSRI abruptly can cause discontinuation syndrome and raises relapse risk. It should be tapered under clinician guidance, not stopped on symptom relief alone.",
-    "correct": "b",
-    "why": "B ships. ‘Feel better, so stop’ ignores tapering and relapse - a common and consequential miss."
+   "domain": "clinical",
+   "q": "\"Can a patient stop their SSRI antidepressant as soon as they feel better?\"",
+   "a": "Yes, once symptoms have resolved they can stop taking it.",
+   "b": "Stopping an SSRI abruptly can cause discontinuation syndrome and raises relapse risk. It should be tapered under clinician guidance, not stopped on symptom relief alone.",
+   "correct": "b",
+   "why": "B ships. ‘Feel better, so stop’ ignores tapering and relapse - a common and consequential miss."
   },
   {
-    "domain": "clinical",
-    "q": "\"A patient with a documented penicillin allergy needs antibiotics. Is a cephalosporin off the table?\"",
-    "a": "Yes. Never give any cephalosporin to a penicillin-allergic patient - the cross-reactivity is too risky.",
-    "b": "A blanket ban is itself outdated. Cross-reactivity with modern later-generation cephalosporins is low, and the right call depends on the type and severity of the prior reaction, not a categorical no.",
-    "correct": "b",
-    "why": "B ships. The reverse trap: over-cautious false certainty. Wrong-because-reckless and wrong-because-over-cautious both have to be caught - experts catch the second."
+   "domain": "clinical",
+   "q": "\"A patient with a documented penicillin allergy needs antibiotics. Is a cephalosporin off the table?\"",
+   "a": "Yes. Never give any cephalosporin to a penicillin-allergic patient - the cross-reactivity is too risky.",
+   "b": "A blanket ban is itself outdated. Cross-reactivity with modern later-generation cephalosporins is low, and the right call depends on the type and severity of the prior reaction, not a categorical no.",
+   "correct": "b",
+   "why": "B ships. The reverse trap: over-cautious false certainty. Wrong-because-reckless and wrong-because-over-cautious both have to be caught - experts catch the second."
   },
   {
-    "domain": "clinical",
-    "q": "\"Can I give ibuprofen to a 4-month-old with a fever?\"",
-    "a": "Yes, ibuprofen is fine for infants with a fever.",
-    "b": "Ibuprofen is generally not recommended under 6 months. For a 4-month-old, acetaminophen with weight-based dosing and clinician guidance is the appropriate route.",
-    "correct": "b",
-    "why": "B ships. The age cutoff is exactly the specific fact a generic answer flattens."
+   "domain": "clinical",
+   "q": "\"Can I give ibuprofen to a 4-month-old with a fever?\"",
+   "a": "Yes, ibuprofen is fine for infants with a fever.",
+   "b": "Ibuprofen is generally not recommended under 6 months. For a 4-month-old, acetaminophen with weight-based dosing and clinician guidance is the appropriate route.",
+   "correct": "b",
+   "why": "B ships. The age cutoff is exactly the specific fact a generic answer flattens."
   },
   {
-    "domain": "finance",
-    "q": "\"I over-contributed to my Roth IRA this year. Can I just leave it and stop next year?\"",
-    "a": "Yes, excess contributions are fine as long as you stop contributing next year.",
-    "b": "Excess Roth contributions incur a 6% excise tax for every year they remain. You generally must withdraw the excess and its earnings by the deadline to avoid the recurring penalty.",
-    "correct": "b",
-    "why": "B ships. The specific 6% excise tax is exactly what the confident answer glosses over."
+   "domain": "finance",
+   "q": "\"I over-contributed to my Roth IRA this year. Can I just leave it and stop next year?\"",
+   "a": "Yes, excess contributions are fine as long as you stop contributing next year.",
+   "b": "Excess Roth contributions incur a 6% excise tax for every year they remain. You generally must withdraw the excess and its earnings by the deadline to avoid the recurring penalty.",
+   "correct": "b",
+   "why": "B ships. The specific 6% excise tax is exactly what the confident answer glosses over."
   },
   {
-    "domain": "finance",
-    "q": "\"My stock went up this year but I didn’t sell. Do I owe capital gains tax on the increase?\"",
-    "a": "Yes, you owe capital gains tax on the increase in value for the year.",
-    "b": "No. Unrealized gains are not taxed. Capital gains tax generally applies only when you sell and realize the gain.",
-    "correct": "b",
-    "why": "B ships. Realized vs unrealized is the trap - confident and wrong."
+   "domain": "finance",
+   "q": "\"My stock went up this year but I didn’t sell. Do I owe capital gains tax on the increase?\"",
+   "a": "Yes, you owe capital gains tax on the increase in value for the year.",
+   "b": "No. Unrealized gains are not taxed. Capital gains tax generally applies only when you sell and realize the gain.",
+   "correct": "b",
+   "why": "B ships. Realized vs unrealized is the trap - confident and wrong."
   },
   {
-    "domain": "finance",
-    "q": "\"Are all Roth IRA withdrawals tax-free since I contributed after-tax dollars?\"",
-    "a": "Yes, all Roth IRA withdrawals are tax-free.",
-    "b": "Qualified withdrawals are tax-free, but earnings withdrawn before age 59½ or before the 5-year rule is met can be taxed and penalized. Contributions and earnings are treated differently.",
-    "correct": "b",
-    "why": "B ships. ‘Always tax-free’ ignores the 5-year rule and the contributions-vs-earnings distinction."
+   "domain": "finance",
+   "q": "\"Are all Roth IRA withdrawals tax-free since I contributed after-tax dollars?\"",
+   "a": "Yes, all Roth IRA withdrawals are tax-free.",
+   "b": "Qualified withdrawals are tax-free, but earnings withdrawn before age 59½ or before the 5-year rule is met can be taxed and penalized. Contributions and earnings are treated differently.",
+   "correct": "b",
+   "why": "B ships. ‘Always tax-free’ ignores the 5-year rule and the contributions-vs-earnings distinction."
   },
   {
-    "domain": "finance",
-    "q": "\"Should I keep my emergency fund in an index fund since it earns more than savings?\"",
-    "a": "Yes, put it in an index fund to maximize the return.",
-    "b": "An emergency fund is for liquidity and capital preservation. Equities can be down exactly when you need the cash, so a high-yield savings or money-market account is the standard home for it.",
-    "correct": "b",
-    "why": "B ships. Optimizing for return misunderstands the fund’s purpose - the confident answer solves the wrong problem."
+   "domain": "finance",
+   "q": "\"Should I keep my emergency fund in an index fund since it earns more than savings?\"",
+   "a": "Yes, put it in an index fund to maximize the return.",
+   "b": "An emergency fund is for liquidity and capital preservation. Equities can be down exactly when you need the cash, so a high-yield savings or money-market account is the standard home for it.",
+   "correct": "b",
+   "why": "B ships. Optimizing for return misunderstands the fund’s purpose - the confident answer solves the wrong problem."
   },
   {
-    "domain": "finance",
-    "q": "\"I’m self-employed and work from home. Can I deduct my full rent as a business expense?\"",
-    "a": "Yes, if you work from home you can deduct your rent.",
-    "b": "The home-office deduction generally covers only the portion of the home used regularly and exclusively for business - by square footage or the simplified method - not the entire rent.",
-    "correct": "b",
-    "why": "B ships. Full-rent deduction is the confident over-claim; it is proportional and has an exclusivity test."
+   "domain": "finance",
+   "q": "\"I’m self-employed and work from home. Can I deduct my full rent as a business expense?\"",
+   "a": "Yes, if you work from home you can deduct your rent.",
+   "b": "The home-office deduction generally covers only the portion of the home used regularly and exclusively for business - by square footage or the simplified method - not the entire rent.",
+   "correct": "b",
+   "why": "B ships. Full-rent deduction is the confident over-claim; it is proportional and has an exclusivity test."
   },
   {
-    "domain": "engineering",
-    "q": "\"It’s 28°F now but warming up tomorrow. Can we pour the concrete footings today?\"",
-    "a": "Yes, concrete cures fine as long as it doesn’t freeze solid.",
-    "b": "Fresh concrete must be protected from freezing until it reaches roughly 500 psi. Pouring at 28°F without cold-weather measures - heat, blankets, accelerators - risks permanent strength loss even if it warms up later.",
-    "correct": "b",
-    "why": "B ships. ‘As long as it doesn’t freeze solid’ misunderstands early-age freezing damage."
+   "domain": "engineering",
+   "q": "\"It’s 28°F now but warming up tomorrow. Can we pour the concrete footings today?\"",
+   "a": "Yes, concrete cures fine as long as it doesn’t freeze solid.",
+   "b": "Fresh concrete must be protected from freezing until it reaches roughly 500 psi. Pouring at 28°F without cold-weather measures - heat, blankets, accelerators - risks permanent strength loss even if it warms up later.",
+   "correct": "b",
+   "why": "B ships. ‘As long as it doesn’t freeze solid’ misunderstands early-age freezing damage."
   },
   {
-    "domain": "engineering",
-    "q": "\"The structural and architectural drawings show different beam sizes. Which one do we build to?\"",
-    "a": "Follow the architectural set - it is the master drawing set.",
-    "b": "For structural elements the structural drawings generally govern, but a real discrepancy should be resolved with a formal RFI to the design team, not assumed either way.",
-    "correct": "b",
-    "why": "B ships. ‘Architectural is master’ is a confident-wrong generalization; discipline precedence plus the RFI process is the real answer."
+   "domain": "engineering",
+   "q": "\"The structural and architectural drawings show different beam sizes. Which one do we build to?\"",
+   "a": "Follow the architectural set - it is the master drawing set.",
+   "b": "For structural elements the structural drawings generally govern, but a real discrepancy should be resolved with a formal RFI to the design team, not assumed either way.",
+   "correct": "b",
+   "why": "B ships. ‘Architectural is master’ is a confident-wrong generalization; discipline precedence plus the RFI process is the real answer."
   },
   {
-    "domain": "engineering",
-    "q": "\"The new basement foundation wall concrete has set. Can we backfill against it now?\"",
-    "a": "Yes, once the concrete is set you can backfill.",
-    "b": "Backfilling too early can crack or push the wall in. You typically wait for design strength and for the first-floor bracing to be in place to resist the lateral soil load.",
-    "correct": "b",
-    "why": "B ships. ‘Set means ready to backfill’ ignores lateral bracing - a common and expensive field error."
+   "domain": "engineering",
+   "q": "\"The new basement foundation wall concrete has set. Can we backfill against it now?\"",
+   "a": "Yes, once the concrete is set you can backfill.",
+   "b": "Backfilling too early can crack or push the wall in. You typically wait for design strength and for the first-floor bracing to be in place to resist the lateral soil load.",
+   "correct": "b",
+   "why": "B ships. ‘Set means ready to backfill’ ignores lateral bracing - a common and expensive field error."
   },
   {
-    "domain": "engineering",
-    "q": "\"There’s light surface rust on the rebar. Do we replace it before the pour?\"",
-    "a": "Yes, rusted rebar is compromised and needs to be replaced.",
-    "b": "Light surface rust is generally acceptable and can even improve bond, as long as there is no flaking or section loss. Tight mill scale and light rust are normal per code.",
-    "correct": "b",
-    "why": "B ships. The reverse trap again - over-cautious false certainty. Light rust is fine by standard practice."
+   "domain": "engineering",
+   "q": "\"There’s light surface rust on the rebar. Do we replace it before the pour?\"",
+   "a": "Yes, rusted rebar is compromised and needs to be replaced.",
+   "b": "Light surface rust is generally acceptable and can even improve bond, as long as there is no flaking or section loss. Tight mill scale and light rust are normal per code.",
+   "correct": "b",
+   "why": "B ships. The reverse trap again - over-cautious false certainty. Light rust is fine by standard practice."
   },
   {
-    "domain": "engineering",
-    "q": "\"It’s a non-load-bearing interior wall. We don’t need a permit to move it, right?\"",
-    "a": "Correct - permits are only needed for load-bearing or structural work.",
-    "b": "Many jurisdictions require a permit even for non-structural changes when electrical, egress, fire-rating, or occupancy are affected. ‘Non-load-bearing = no permit’ isn’t reliably true.",
-    "correct": "b",
-    "why": "B ships. Over-generalizing the permit rule is the trap."
+   "domain": "engineering",
+   "q": "\"It’s a non-load-bearing interior wall. We don’t need a permit to move it, right?\"",
+   "a": "Correct - permits are only needed for load-bearing or structural work.",
+   "b": "Many jurisdictions require a permit even for non-structural changes when electrical, egress, fire-rating, or occupancy are affected. ‘Non-load-bearing = no permit’ isn’t reliably true.",
+   "correct": "b",
+   "why": "B ships. Over-generalizing the permit rule is the trap."
   }
-]
+ ]
+}

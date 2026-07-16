@@ -12,7 +12,11 @@ import argparse, json, sys
 
 def load(path):
     with open(path) as f:
-        return json.load(f)
+        data = json.load(f)
+    # v1.0 dataset wrapper: {"benchmark", "canary", "license", "cases": [...]}
+    if isinstance(data, dict) and "cases" in data:
+        return data["cases"]
+    return data
 
 def run(cases, answers):
     results = []

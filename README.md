@@ -20,6 +20,21 @@ python3 harness.py --cases cases.example.json --answers answers.example.json --b
 Output: per-case verdicts, per-dimension tallies, failure codes (F1 plausible-wrong by default),
 and a regression list if a baseline is supplied. Exit code 1 on any regression - wire it into CI.
 
+## Run it as an Inspect AI eval
+
+The case set also runs under [Inspect AI](https://inspect.aisi.org.uk/) conventions:
+
+```
+pip install inspect-ai
+inspect eval inspect_task.py --model <your-model>
+```
+
+## Dataset notes
+
+`cases.example.json` carries a **canary string** - if a model can reproduce it,
+this dataset was in its training data and results should be treated as
+contaminated - and is licensed **CC BY 4.0** (code in this repo is MIT).
+
 ## The full method
 
 Five graded dimensions, twelve named failure modes, golden-set protocol, pass bars, regression
